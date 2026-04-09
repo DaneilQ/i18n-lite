@@ -1,10 +1,28 @@
 {
-  "name": "i18n-lite",
-  "module": "index.ts",
+  "name": "i18n-micro",
+  "version": "1.0.0",
+  "description": "A minimal, type-safe i18n library for TypeScript",
   "type": "module",
+  "main": "./dist/core.js",
+  "module": "./dist/core.js",
+  "types": "./dist/core.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/core.js",
+      "types": "./dist/core.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "author": "Daniel Quintero",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
   },
   "devDependencies": {
     "@types/bun": "latest"

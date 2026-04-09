@@ -1,4 +1,4 @@
-# i18n-lite
+# i18n-micro
 
 A minimal, type-safe internationalization library for TypeScript. Built for the client, works everywhere.
 
@@ -12,11 +12,11 @@ A minimal, type-safe internationalization library for TypeScript. Built for the 
 ## Install
 
 ```bash
-bun add i18n-lite
+bun add i18n-micro
 ```
 
 ```bash
-npm install i18n-lite
+npm install i18n-micro
 ```
 
 ## Usage
@@ -24,7 +24,7 @@ npm install i18n-lite
 ### Define your translations
 
 ```ts
-import I18n from "i18n-lite";
+import I18n from "i18n-micro";
 
 const i18n = new I18n(
     ["en", "es"],
