@@ -95,6 +95,11 @@ The library infers deep dot-notation paths from your translation objects at the 
 - Locale codes passed to `changeLocale()` are restricted to the ones you defined
 - All of this works **without codegen or extra build steps**.
 
+## Sites
+
+[npm](https://www.npmjs.com/package/i18n-micro)
+[github](https://github.com/DaneilQ/i18n-micro)
+
 ## License
 
 MIT © Daniel Quintero
